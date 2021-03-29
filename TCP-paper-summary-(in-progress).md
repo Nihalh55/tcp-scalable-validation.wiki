@@ -20,6 +20,7 @@ INTRO
 	- TCP’s window flow control - send rate inversely proportional to delay
 	- TCP + FPQ - send rate inversely proportional to no of TCPs sharing a link
 	- FPQ - heavy load - every transfer - same queuing delay - fairer - overall same delay as loss feedback
+
 TCP in high loss rates
 - A TCP sender - sets send data rate using window flow control - one window packets - one round trip time
 - TCP adjusts window size - reflects network conditions 
